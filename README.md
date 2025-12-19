@@ -1,4 +1,4 @@
-# CAD vs Real Image Verification (Static Report)
+# CAD vs Real Image Verification
 
 This project implements a complete **CAD vs Real** verification pipeline for **per-part presence/absence** using:
 - **Deterministic CAD + pixel-wise mask** as ground truth
@@ -85,12 +85,6 @@ Visuals:
 - CAD/mask are correct ground truth for *expected* parts.
 - Real image is **approximately aligned**; if resolution differs, CAD/mask are resized to real size.
 - The task is presence/absence (not full pose/dimension verification).
-
-## Limitations
-
-- No explicit CAD→Real registration step (homography/pose); large misalignment will hurt scores.
-- Real image lighting/texture can produce edges that confuse simple edge overlap.
-- No per-part real segmentation is performed (only evidence within expected ROI).
 
 ## Future improvements
 
